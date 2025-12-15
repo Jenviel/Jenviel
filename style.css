@@ -1,111 +1,60 @@
-/* RESET DASAR */
 * {
-  box-sizing: border-box;
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
 
-/* BODY FULL LAYAR */
-body {
-  width: 100vw;
-  height: 100vh;
-  font-family: Arial, sans-serif;
-  background: #000;
-}
-
-/* CONTAINER UTAMA */
-.chat-container {
-  width: 100%;
+body, html {
   height: 100%;
-  display: flex;
-  flex-direction: column;
-}
-
-/* HEADER */
-.chat-header {
-  background: #0f172a;
-  color: white;
-  text-align: center;
-  padding: 15px;
-  font-weight: bold;
-}
-
-/* AREA CHAT */
-.chat-box {
-  flex: 1;
-  padding: 15px;
+  font-family: Arial, sans-serif;
   background-image: url("assets/images/wallpaper.jpg");
   background-size: cover;
   background-position: center;
-  overflow-y: auto;
-  position: relative;
 }
 
-/* OVERLAY GELAP BIAR TEKS KELIATAN */
-.chat-box::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.4);
-}
-
-/* PESAN */
-.chat-box > div {
-  position: relative;
-  z-index: 1;
-  margin-bottom: 10px;
-  padding: 10px 12px;
+.chat-container {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  width: 300px;
+  max-height: 400px;
+  background: rgba(255, 255, 255, 0.9);
   border-radius: 10px;
-  max-width: 80%;
-  color: white;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
 }
 
-/* PESAN BOT */
-.bot {
-  background: rgba(0, 0, 0, 0.6);
-  align-self: flex-start;
+.chat-header {
+  background: #333;
+  color: #fff;
+  padding: 10px;
+  text-align: center;
+  font-weight: bold;
 }
 
-/* PESAN USER */
-.user {
-  background: rgba(37, 99, 235, 0.8);
-  align-self: flex-end;
-  margin-left: auto;
+.chat-box {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
 }
 
-/* INPUT AREA */
 .chat-input {
   display: flex;
-  background: #020617;
+  border-top: 1px solid #ccc;
 }
 
-/* INPUT TEXT */
 .chat-input input {
   flex: 1;
-  padding: 14px;
+  padding: 5px;
   border: none;
   outline: none;
-  font-size: 16px;
 }
 
-/* BUTTON */
 .chat-input button {
-  padding: 0 20px;
+  padding: 5px 10px;
+  background: #333;
+  color: #fff;
   border: none;
-  background: #2563eb;
-  color: white;
-  font-size: 16px;
   cursor: pointer;
-}
-
-/* HP FRIENDLY */
-@media (max-width: 600px) {
-  .chat-header {
-    padding: 12px;
-    font-size: 16px;
-  }
-
-  .chat-input input {
-    font-size: 16px;
-  }
 }
