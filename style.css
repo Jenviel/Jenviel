@@ -1,0 +1,111 @@
+/* RESET DASAR */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* BODY FULL LAYAR */
+body {
+  width: 100vw;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background: #000;
+}
+
+/* CONTAINER UTAMA */
+.chat-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.chat-header {
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-weight: bold;
+}
+
+/* AREA CHAT */
+.chat-box {
+  flex: 1;
+  padding: 15px;
+  background-image: url("assets/images/wallpaper.jpg");
+  background-size: cover;
+  background-position: center;
+  overflow-y: auto;
+  position: relative;
+}
+
+/* OVERLAY GELAP BIAR TEKS KELIATAN */
+.chat-box::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+/* PESAN */
+.chat-box > div {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  max-width: 80%;
+  color: white;
+}
+
+/* PESAN BOT */
+.bot {
+  background: rgba(0, 0, 0, 0.6);
+  align-self: flex-start;
+}
+
+/* PESAN USER */
+.user {
+  background: rgba(37, 99, 235, 0.8);
+  align-self: flex-end;
+  margin-left: auto;
+}
+
+/* INPUT AREA */
+.chat-input {
+  display: flex;
+  background: #020617;
+}
+
+/* INPUT TEXT */
+.chat-input input {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+/* BUTTON */
+.chat-input button {
+  padding: 0 20px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* HP FRIENDLY */
+@media (max-width: 600px) {
+  .chat-header {
+    padding: 12px;
+    font-size: 16px;
+  }
+
+  .chat-input input {
+    font-size: 16px;
+  }
+}
